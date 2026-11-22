@@ -1,0 +1,25 @@
+# Python environments and generated files
+**/venv/
+**/.venv/
+**/__pycache__/
+*.py[cod]
+
+# Local databases and Django-generated files
+*.sqlite3
+**/staticfiles/
+
+# Node.js and Expo
+**/node_modules/
+**/.expo/
+**/dist/
+**/web-build/
+*.tsbuildinfo
+
+# Local secrets and environment configuration
+**/.env
+**/.env.*
+!**/.env.example
+
+# Operating system files
+.DS_Store
+Thumbs.db
